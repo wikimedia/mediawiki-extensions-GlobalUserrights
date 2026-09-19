@@ -208,6 +208,11 @@ $specialPageAliases['sa'] = [
 	'GlobalUserrights' => [ 'वैश्विकयोजकाधिकार' ],
 ];
 
+/** Sicilian (sicilianu) */
+$specialPageAliases['scn'] = [
+	'GlobalUserrights' => [ 'DrittiUtentiGlubbali' ],
+];
+
 /** Slovak (slovenčina) */
 $specialPageAliases['sk'] = [
 	'GlobalUserrights' => [ 'GlobálnePoužívateľskéPráva' ],
