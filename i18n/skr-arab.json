@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"globaluserrights": "عالمی ورتݨ آلے دے حقوق دا انتظام",
+	"gur-desc": "آسان [[Special:GlobalUserRights|عالمی ورتݨ آلا حق]] انتظام",
+	"gur-rightslog-name": "عالمی حقوق لاگ",
+	"gur-rightslog-header": "اے عالمی حقاں وچ تبدیلیاں دا لاگ ہے۔",
+	"gur-rightslog-entry": "$1 کیتے عالمی گروپ رکنیت $2 توں $3 وچ بدل ݙتی",
+	"action-userrights-global": "عالمی ورتن آلا حق سنبھالو",
+	"right-userrights-global": "عالمی ورتن آلا حق سنبھالو"
+}
